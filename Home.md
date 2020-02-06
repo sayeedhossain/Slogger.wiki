@@ -1,6 +1,6 @@
 Welcome to the Slogger wiki!
 
-How to install on windows?
+
 
 
 How to install on linux?
